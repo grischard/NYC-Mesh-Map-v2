@@ -6,7 +6,10 @@ const linkColors: Record<string, LinkColor> = {
     Fiber: [246, 190, 0, 255],
     Ethernet: [34, 197, 94, 255],
     VPN: [204, 153, 255, 255],
-    '60 GHz': [3, 252, 248, 255]
+    '60 GHz': [3, 252, 248, 255],
+    '24 GHz': [3, 252, 248, 255],
+    '6 GHz': [3, 252, 248, 255],
+    '70-80 GHz': [3, 252, 248, 255]
 }
 
 const inactiveLinkColor: LinkColor = [170, 170, 170, 255]
